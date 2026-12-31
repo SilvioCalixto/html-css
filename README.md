@@ -1,16 +1,9 @@
-# html-css — exercícios de HTML5 e CSS3 (2022)
+# HTML e CSS — meus primeiros exercícios
 
-Repositório dos exercícios que fiz no curso de HTML5 e CSS3 do Curso em Vídeo, entre setembro e outubro de 2022. É material de estudo antigo, mantido como registro do começo dos meus estudos de front-end — não é um projeto atual nem um site publicado.
+Este repositório guarda o começo da minha caminhada no front-end: os exercícios e desafios que fiz no curso de HTML5 e CSS3 do Curso em Vídeo, entre setembro e outubro de 2022. Foi aqui que eu vi uma página nascer pela primeira vez a partir do código que eu mesmo escrevi, e isso me fisgou de um jeito que não soltou mais.
 
-## O que tem aqui
+Em `exercicios/` estão as pastas de `ex001` a `ex026`, seguindo a ordem das aulas. Comecei pelo básico — estrutura da página, títulos, parágrafos e links — e fui avançando para listas, imagens, fontes e cores. Mais para o fim vieram os formulários, no `ex025`, e as media queries no `ex026`, quando comecei a entender como uma página se adapta a telas de tamanhos diferentes. Já em `desafios/` ficaram os desafios do curso, do `desafios-001-a-009` até o `d014`, que eram os momentos de juntar tudo e montar algo com mais cara de site. Dois deles eu gostei tanto que ganharam repositórios próprios depois: a página do mascote do Android e o Cordel Moderno.
 
-- `exercicios/` — pastas `ex001` a `ex026` com os exercícios das aulas: estrutura de páginas, links, listas, imagens, fontes, cores, formulários (`ex025`, que inclui até um `cadastro.php` de teste) e media queries (`ex026`, com as variações `mq001` a `mq005`).
-- `desafios/` — os desafios do curso, de `desafios-001-a-009` até `d014`. Alguns deles, como a página do mascote do Android (`d010`) e o Cordel Moderno (`d012`), também viraram repositórios próprios.
+É tudo HTML5 e CSS3 puros, sem framework e sem etapa de build — um ou outro exercício tem um JavaScript pontual, mas o foco aqui sempre foi marcação e estilo. Não é um projeto atual nem um site publicado; é o meu caderno de estudos daquela época, e eu faço questão de manter.
 
-## Stack
-
-HTML5 e CSS3 puros, sem framework nem build. Um ou outro exercício usa JavaScript/jQuery pontual, mas o foco do repositório é marcação e estilo.
-
-## Como abrir
-
-Não há nada para instalar: abra o `index.html` (ou o arquivo `.html` principal) de qualquer pasta de exercício ou desafio direto no navegador.
+Para olhar qualquer exercício, abra o `index.html` da pasta dele direto no navegador. Não precisa instalar nada.
